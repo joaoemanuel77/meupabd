@@ -4,7 +4,7 @@
 from supabase import Supabase
 from empresa.config.database import SupabaseConnection
 from empresa.dao.funcionario_dao import FuncionarioDAO
-
+#
 client = SupabaseConnection().client
 
 # Criando DAO para acessar a tabela funcionario
